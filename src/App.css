@@ -59,12 +59,28 @@
     linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent 52%);
 }
 
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
-  font-size: 0.8rem;
+.hero-name {
+  margin-bottom: 0.35rem;
+}
+
+.hero-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.hero-role {
+  margin: 0;
   color: var(--muted);
-  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin-bottom: 0.65rem;
 }
 
 .hero-copy {
@@ -450,6 +466,12 @@ li {
   .hero {
     padding-top: 2rem;
     min-height: 18rem;
+  }
+
+  .hero-title-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
   }
 
   .app-webgl-bg {

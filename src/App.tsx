@@ -204,8 +204,11 @@ function App() {
       <WebGLBackdrop className="app-webgl-bg" />
       <div className="folio">
         <header className="hero">
-          <p className="eyebrow">Jamie Kozminska</p>
-          <h1>From retail leadership to shipping production software.</h1>
+          <div className="hero-title-row">
+            <h1 className="hero-name">Jamie Kozminska</h1>
+            <p className="hero-role">Software Engineer</p>
+          </div>
+          <p className="hero-subtitle">From retail leadership to shipping production software.</p>
           <p className="hero-copy">
             I design and deliver reliable web platforms across legacy and modern stacks, with a
             focus on secure integrations, maintainable systems, and strong team collaboration.
